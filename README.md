@@ -200,8 +200,8 @@ import cv2
 import numpy as np
 import pyautogui
 
-HOST = "hbchy-2a09-bac5-31cc-319--4f-94.run.pinggy-free.link"
-PORT = 43831
+HOST = "твои данные" # получить в pizda_server
+PORT = твой порт #получить в pizda_server
 
 def hide_console():
     try:
